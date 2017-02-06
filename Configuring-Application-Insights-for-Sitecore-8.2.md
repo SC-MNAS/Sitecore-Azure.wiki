@@ -5,7 +5,7 @@ Follow below procedure to configure Application Insights for Sitecore 8.2
 * Copy **Sitecore.Cloud.ApplicationInsights.config** to **App_Config\Include\zzz\** directory
 * Copy **Sitecore.Cloud.ApplicationInsights.dll** to **bin** directory
 * Add connection string to **App_Config\ConnectionStrings.config** file 
-<add name="appinsights.instrumentationkey" connectionString="xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx" /> and update your InstrumentationKey accordingly
+`<add name="appinsights.instrumentationkey" connectionString="xxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxx" /> `and update your InstrumentationKey accordingly
 
 Run you website and monitor it through Application Insights over Azure :)
 
